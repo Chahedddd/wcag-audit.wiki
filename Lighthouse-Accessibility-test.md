@@ -1,6 +1,9 @@
+
 Lighthouse Accessibility test (Apple.com)
 
 <img width="1870" height="1316" alt="Schermafbeelding 2026-10-25 181941" src="https://github.com/user-attachments/assets/6ec72f8b-5389-4e2e-b725-523e5d76aca9" />
+
+
 
 Lighthouse Accessibility test (mijn dashboard pagina, Pediaconnect)
 
